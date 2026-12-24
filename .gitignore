@@ -32,3 +32,5 @@ data/
 
 #Tests
 tests/
+# Comparison outputs (regenerate with tools/compare.py)
+samples/out/
