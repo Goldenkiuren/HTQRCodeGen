@@ -1,5 +1,7 @@
 # HTQRCodeGen
 
+*[Leia em português](README.pt-BR.md)*
+
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![QR: segno + zxing-cpp](https://img.shields.io/badge/QR-segno%20%2B%20zxing--cpp-2E3440)](#how-it-works)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
